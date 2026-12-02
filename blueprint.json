@@ -1,0 +1,23 @@
+{
+  "name": "ecommerce",
+  "version": "0.1.0",
+  "entry": "README.md",
+  "kind": "project",
+  "description": "Headless online store: catalog with variants, search, cart, checkout, payments with webhooks, orders, inventory reservations, shipping, promotions, returns, admin",
+  "layers": [
+    "backend",
+    "frontend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "NestJS",
+    "PostgreSQL",
+    "Stripe or local gateway"
+  ],
+  "reference": "Patterns from medusajs/medusa, saleor/saleor, vendure-ecommerce/vendure, spree/spree (no code copied)",
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)"
+}
